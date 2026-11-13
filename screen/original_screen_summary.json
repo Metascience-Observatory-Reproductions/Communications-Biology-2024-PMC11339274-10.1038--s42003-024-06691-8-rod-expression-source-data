@@ -1,0 +1,58 @@
+{
+ "rngdetect_version": "0.1.0",
+ "analysed_at": "2026-11-13T10:45:05+00:00",
+ "index": {
+  "n_streams": 26489,
+  "n_seeds": 1104,
+  "stream_specs": [
+   "numpy_legacy:normal:even",
+   "numpy_legacy:normal:even:w1",
+   "numpy_legacy:normal:odd",
+   "numpy_legacy:normal:odd:w1",
+   "numpy_legacy:uniform",
+   "numpy_legacy:uniform:w1",
+   "numpy_mt19937:normal",
+   "numpy_mt19937:uniform",
+   "numpy_pcg64:normal",
+   "numpy_pcg64:uniform",
+   "python_random:normal:even",
+   "python_random:normal:even:w1",
+   "python_random:normal:normalvariate",
+   "python_random:normal:odd",
+   "python_random:normal:odd:w1",
+   "python_random:uniform",
+   "python_random:uniform:w1",
+   "r_mt:normal:even",
+   "r_mt:normal:odd",
+   "r_mt:uniform",
+   "stata_kiss32:normal:invnormal",
+   "stata_kiss32:uniform",
+   "stata_mt64:normal:invnormal",
+   "stata_mt64:uniform"
+  ]
+ },
+ "options": {
+  "margin_bits": 36.0,
+  "gpu": true,
+  "jobs": 8,
+  "index": "/home/dan/.cache/rngdetect/index",
+  "n_streams": 26489
+ },
+ "supplementary_input": {
+  "file": "supplementary/42003_2024_6691_MOESM4_ESM.xlsx",
+  "sha256": "6c084ca88424717434a15001ea715279acd4742f2b0851bdcc28ad287243f633",
+  "analysed_at": "2026-11-13T10:45:05+00:00",
+  "seconds": null,
+  "error": null,
+  "n_sequences": 1288,
+  "n_tested": 1288,
+  "sequence_stats": {
+   "tabular": {
+    "n_ge_8": 1288
+   }
+  },
+  "inventory": null,
+  "n_hits_all_tiers": 95
+ },
+ "n_findings": 1
+}
