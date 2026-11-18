@@ -11,6 +11,10 @@
 
 Wang Y., Becker S., Finkelstein S., Dyka F. M., Liu H., Eminhizer M., Hao Y., Brush R. S., Spencer W. J., Arshavsky V. Y., Ash J. D., Du J., Agbaga M.-P., Vinberg F., Ellis J. M., Lobanova E. S. "Acyl-CoA synthetase 6 controls rod photoreceptor function and survival by shaping the phospholipid composition of retinal membranes". *Communications Biology* 7, article 1027 (2024). DOI: [10.1038/s42003-024-06691-8](https://doi.org/10.1038/s42003-024-06691-8). Europe PMC: [PMC11339274](https://europepmc.org/article/PMC/PMC11339274).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplementary Data 2 (`42003_2024_6691_MOESM4_ESM.xlsx`), sheet "Figure 7", panel d (sheet rows 13-1761). The sheet has one row per cell and one column per gene, for WT (Acsl6+/+) and Acsl6-/- mice: Srebf1, Srebf2, Scd1, Scd2, Fads1, Fads2, Stat3, Rho. The sheet's own labels are in `PMC11339274-rod-expression-source-data.csv`, which transcribes the panel row by row; panel b (rows 3-6) is in `panel_b.csv`.
@@ -225,7 +229,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by National Institutes of Health grants EY030043 (E.S.L.), EY030513 (M.P.A.), EY032051 and EY031720 (J.D.A.), EY030451 (V.Y.A.), EY032462 (J.D.), EY031706 and EY034986 (F.V.), core grants P30 EY008098, EY005722, EY021725, EY014800, training grant T32 EY024234, Diabetes Research Connection and a seed grant from the University of Utah School of Medicine (S.B.), Career Development Awards (F.V. and W.J.S.), and unrestricted grants from Research to Prevent Blindness foundation to University of Pittsburgh, University of Oklahoma, University of Utah and Duke University."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
